@@ -1,0 +1,10 @@
+##Done Well
+* CSS: Custom styling & use of keyframes
+* Controller: Abstracting params to private methods
+* Script Tags: Including only the necessary JavaScript in an HMTL view
+* Vendor Assets: Including bootstrap in your vendor folder
+
+##Needs Improvement
+* Create a Readme for your app, so people know what it does & how to use it!
+* Create partials for your forms
+* Use [Metapinger](http://metapinger.herokuapp.com/) to improve your app's [load time](http://stackoverflow.com/questions/2606190/why-are-my-basic-heroku-apps-taking-two-seconds-to-load#answer-2606240)
